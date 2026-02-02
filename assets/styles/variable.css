@@ -1,0 +1,35 @@
+@import url("./reset.css");
+
+:root{
+    /* color */
+    --color-grey500:#4D4F62;
+    --color-grey-400:#6A7178;
+    --color-white:#FFFFFF;
+     --color-red:#EA5454;
+     --color-cyan:#44D3D2;
+     --color-blue:#549EF2;
+     --color-orange:#FCAE4A;
+
+
+     /* -------------------typography----------------- */
+     /* font size */
+     --font-lg:36px;
+     --font-md:20px;
+     --font-sm:15px;
+     --font-vsm:13px;
+
+     /* line height */
+     --line-lg:160%;
+     --line-md:140%;
+     --line-sm:135%;
+
+     /* Letter spacing */
+     --letter-1:0.25px;
+
+     /* Spacing */
+     --space-500:40px;
+     --space-400:32px;
+     --space-300:24px;
+     --space-200:16px;
+     --space-100:8px;
+}
